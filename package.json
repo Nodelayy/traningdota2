@@ -1,0 +1,25 @@
+{
+  "name": "dota-training-hub",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "iron-session": "^8.0.4",
+    "next": "^14.2.25",
+    "openid": "^2.0.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/openid": "^2.0.5",
+    "@types/react": "^18.3.18",
+    "typescript": "^5.7.3"
+  }
+}
